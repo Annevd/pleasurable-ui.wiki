@@ -10,6 +10,7 @@ Welcome to the pleasurable-ui wiki!
 
 ### Overig
 
+- [Samenwerking]()
 - [🏃‍♀️ Sprint review]()
 
 ## Sprint planning
@@ -25,10 +26,7 @@ Welcome to the pleasurable-ui wiki!
 
 ## DoD
 
-- [x] Je website is online gepubliceerd
-- [x] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
-- [x] Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
-- [x] Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
-- [x] Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren
-- [x] Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om te testen of jouw website voldoet aan standaarden en gebruiksvriendelijk is
-- [x] Je hebt client-side Javascript gebruikt om de interface te verrijken
+- [x] Je hebt je website samen ontworpen en gemaakt en de website is online gepubliceerd
+- [x] Je hebt je proces bijgehouden van het iteratief (samen)werken in de Wiki
+- [x] Je toont aan dat je in de bouw-, integratie- en testfase verschillende methoden en technieken hebt ingezet om samen te werken met code
+- [x] Je hebt client-side scripting technieken gebruikt om een interface te ontwerpen en maken waar gebruikers blij van worden
