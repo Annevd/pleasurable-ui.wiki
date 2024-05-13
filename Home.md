@@ -2,11 +2,11 @@ Welcome to the pleasurable-ui wiki!
 
 ## DLC
 
-- [💡 Analyseren]()
-- [✏️ Ontwerpen]()
-- [🔨 Bouwen]()
-- [🖥️ Integreren]()
-- [🎮 Testen]()
+- [💡 Analyseren](https://github.com/Annevd/pleasurable-ui/wiki/1.-Analyseren)
+- [✏️ Ontwerpen](https://github.com/Annevd/pleasurable-ui/wiki/2.-Ontwerpen)
+- [🔨 Bouwen](https://github.com/Annevd/pleasurable-ui/wiki/3.-Bouwen)
+- [🖥️ Integreren](https://github.com/Annevd/pleasurable-ui/wiki/4.-Integreren)
+- [🎮 Testen](https://github.com/Annevd/pleasurable-ui/wiki/5.-Testen)
 
 ### Overig
 
