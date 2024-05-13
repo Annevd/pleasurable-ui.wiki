@@ -16,13 +16,19 @@ Welcome to the pleasurable-ui wiki!
 ## Sprint planning
 
 ### Week 1:
-- [ ] 
+- [ ] Practicum User Generated Content
+- [ ] Workshop Feature branches & pull requests
+- [ ] Code/Design-review
 
 ### Week 2:
-- [ ] 
+- [ ] Workshop Selectors en states van interactieve elementen
+- [ ] Workshop Client-side scripting for UX
+- [ ] Code/Design-review
 
 ### Week 3:
-- [ ]
+- [ ] Workshop Client-side scripting for UX
+- [ ] Sprint review
+- [ ] Retrospect
 
 ## DoD
 
