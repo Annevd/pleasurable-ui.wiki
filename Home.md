@@ -16,8 +16,8 @@ Welcome to the pleasurable-ui wiki!
 ## Sprint planning
 
 ### Week 1:
-- [ ] Practicum User Generated Content
-- [ ] Workshop Feature branches & pull requests
+- [x] Practicum User Generated Content
+- [x] Workshop Feature branches & pull requests
 - [ ] Code/Design-review
 
 ### Week 2:
