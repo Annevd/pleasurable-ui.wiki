@@ -95,8 +95,15 @@ Vervolgens zorg ik dat het menu wordt open getoggeld wanneer er op de button wor
 
 ## tests
 
+performance en accessibility test:
+
+<img width="406" alt="Scherm­afbeelding 2024-05-16 om 23 45 45" src="https://github.com/Annevd/pleasurable-ui/assets/144009709/889d3ce4-d43c-4ac0-a105-8e819723ad8f">
+
+keyboard test: tijdens de keyboard test kwam ik erachter dat hij niet door het menu gaat. Dit komt doordat ik de ```button``` voor het hamburger-menu had veranderd naar een ```label``` tag. Oplossing: tab-index toevoegen.
 
 ***
+
+
 
 # Lisa
 
