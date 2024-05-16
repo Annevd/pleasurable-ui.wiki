@@ -58,6 +58,44 @@ document.addEventListener("DOMContentLoaded", function () {
 ***
 
 # Wing
+## 🦕 16 mei 2024:
+### pleasurable menu: circular reveal menu transition
+
+Om een soort van circular reveal menu te maken heb ik eerst de code voor huidige dropdown menu weggehaald. Vervolgens heb ik het volgende toegevoegd voor de circular reveal effect.
+
+Als eerst heb ik van de buttons een toggle gemaakt voor het openen en sluiten van het menu. Hiervoor heb ik ```<button>``` veranderd naar ```<label>```. Omdat het ```for``` attribute niet werkt/bedoeld is voor de ```button``` tag.
+
+``` ejs
+<input type="checkbox" id="active">
+
+<label for="active" title="open menu" class="menu-button home">
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path ............../>
+    </svg>
+</label>
+```
+
+In css geef ik de property ```clip-path``` mee aan de nav. Met ```clip-path``` zorg ik ervoor dat het menu voor een deel zichtbaar is maar voor een deel ook verborgen is. Deze zichtbare knip/cut staat op dezelfde positie als de menu-button. Verder geef ik alvast een transitie mee voor een smooth animatie.
+
+``` css
+nav {
+  clip-path: circle(0rem at calc(100% - 3rem) calc(100% - 3rem));
+  transition: clip-path 0.5s ease-in-out;
+``` 
+
+Vervolgens zorg ik dat het menu wordt open getoggeld wanneer er op de button wordt geklikt, oftewel wanneer de checkbox actief is. De radius van de knip/cut van het menu vergroot met 75%.
+
+``` css
+#active:checked ~ nav {
+  clip-path: circle(75%);
+}
+```
+
+
+
+
+
+
 
 
 
