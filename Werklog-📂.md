@@ -23,3 +23,20 @@ veeel te veel tijd aan het besteden aan het icoon van het menu, en het animeren 
             <rect class="rect-three" y="60" width="90" height="14" rx="8" fill="#fff"></rect>
     </svg>
 ```
+
+```css
+.cross-one {
+  transform: rotate(-45deg);
+  translate: 5px -20px;
+}
+
+.cross-two {
+  transform: rotate(45deg);
+  translate: 35px -55px;
+}
+
+.fade-rect {
+  opacity: 0;
+  translate: -200px;
+}
+```
