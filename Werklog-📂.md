@@ -158,3 +158,10 @@ de huidige versie:
 Ik heb een media query gebruikt zodat het op een groot scherm vanaf de zijkant komt. Als het dan nog boven stond werden de list items te breed, en zag het er niet meer goed uit.
 
 Ik wil nog wel iets meer doen met de hovers of animaties, misschien nog een soort backdrop toevoegen zodat de rest van het scherm erachter wat meer wegvalt wanneer het menu open geklapt is.
+
+### Lighthouse
+
+voor de zekerheid even een lighthouse test gedaan, en het is 100% accessible!
+
+<img width="533" alt="Scherm­afbeelding 2024-05-16 om 16 00 16" src="https://github.com/Annevd/pleasurable-ui/assets/131701505/80746b8f-85de-4470-a2f7-e428f94472ef">
+
