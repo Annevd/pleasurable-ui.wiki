@@ -12,8 +12,6 @@ Ik heb het nu nog in de code staan als een hover maar ga dit later nog omzetten 
 
 ![image](https://github.com/Annevd/pleasurable-ui/assets/144004647/00d00979-f66e-4569-8380-cde221daaac1)
 
-## Pleasurable menu 2
-
 ### 🟢 16.05:
 
 Vandaag ben ik verder gegaan aan het nieuwe menu.
