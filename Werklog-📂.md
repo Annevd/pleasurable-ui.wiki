@@ -40,3 +40,7 @@ veeel te veel tijd aan het besteden aan het icoon van het menu, en het animeren 
   translate: -200px;
 }
 ```
+
+resultaat: 
+
+![ezgif com-crop](https://github.com/Annevd/pleasurable-ui/assets/131701505/8a8fdec6-3c34-4834-aeee-eba46c7b8df2)
