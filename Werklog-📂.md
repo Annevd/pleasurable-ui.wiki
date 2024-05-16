@@ -157,4 +157,4 @@ de huidige versie:
 
 Ik heb een media query gebruikt zodat het op een groot scherm vanaf de zijkant komt. Als het dan nog boven stond werden de list items te breed, en zag het er niet meer goed uit.
 
-Ik wil nog wel iets meer doen met de hovers of animaties, misschien nog een soort backdrop toevoegen zodat de rest van het scherm erachter wat meer wegvalt.
+Ik wil nog wel iets meer doen met de hovers of animaties, misschien nog een soort backdrop toevoegen zodat de rest van het scherm erachter wat meer wegvalt wanneer het menu open geklapt is.
