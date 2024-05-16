@@ -176,3 +176,7 @@ resultaat:
 ### menu 
 
 ik heb [deze bron](https://medium.com/@maketechstuff/how-to-close-sidebar-menu-when-click-outside-it-3fff95ba2c22) gebruikt om ervoor te zorgen dat het menu ook dicht klapt wanneer je op een andere plek in het scherm klikt.
+
+dit is het resultaat!
+
+![ezgif com-crop](https://github.com/Annevd/pleasurable-ui/assets/131701505/032a131e-6039-42dd-ae81-f6d0e3ded40c)
