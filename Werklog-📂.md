@@ -2,7 +2,7 @@
 
 ## Pleasurable menu 
 
-### 🟡 15 mei 2024:
+### 🟡 15.05:
 
 Vandaag ben ik begonnen met het maken van mijn eerder geschetste ontwerp. Het plan was om een quick menu op de hover te maken, en het volledige menu op de click, maar na overleggen met een docent heb ik besloten het quick menu gewoon als menu te maken met een click. Het wordt anders namelijk verwarrend voor de gebruiker, omdat in beide menus precies hetzelfde zouden staan, en dat dus dubbelop zou zijn. Daarnaast geeft dit quick menu een soort 'app' uitstraling wat goed bij Tumi Muno past.
 
@@ -14,7 +14,7 @@ Ik heb het nu nog in de code staan als een hover maar ga dit later nog omzetten 
 
 ## Pleasurable menu 2
 
-### 🟢 16 mei 2024:
+### 🟢 16.05:
 
 Vandaag ben ik verder gegaan aan het nieuwe menu.
 Als eerst heb ik de knoppen om het menu te openen en te sluiten omgezet naar 1 knop die beide acties afhandeld. In plaats van een `svg`  heb ik nu 3 `<span>`'s gebruikt om deze te animeren naar een kruisje. Op deze manier heb ik minder html en een leuke animatie. Dit heb ik gemaakt aan de hand van [dit](https://codepen.io/shooft/pen/oNdeLXQ) voorbeeld.
