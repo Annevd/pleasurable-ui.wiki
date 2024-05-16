@@ -65,7 +65,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
 # Lisa
 
-### 🌸 16.05
+## 🌸 16.05
+
+### icon 🍔
 
 veeel te veel tijd aan het besteden aan het icoon van het menu, en het animeren van de svg.
 
@@ -97,3 +99,8 @@ veeel te veel tijd aan het besteden aan het icoon van het menu, en het animeren 
 resultaat: 
 
 ![ezgif com-crop](https://github.com/Annevd/pleasurable-ui/assets/131701505/8a8fdec6-3c34-4834-aeee-eba46c7b8df2)
+
+
+### menu 
+
+ik heb [deze bron](https://medium.com/@maketechstuff/how-to-close-sidebar-menu-when-click-outside-it-3fff95ba2c22) gebruikt om ervoor te zorgen dat het menu ook dicht klapt wanneer je op een andere plek in het scherm klikt.
