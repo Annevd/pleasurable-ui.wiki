@@ -11,6 +11,7 @@ Welcome to the pleasurable-ui wiki!
 ### Overig
 
 - [📂 Werklog](https://github.com/Annevd/pleasurable-ui/wiki/Werklog-%F0%9F%93%82)
+- [Kampvuursessie](https://github.com/Annevd/pleasurable-ui/wiki/Kampvuursessie)
 - [🏃‍♀️ Sprint review]()
 
 ## Sprint planning
