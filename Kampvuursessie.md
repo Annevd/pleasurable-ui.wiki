@@ -17,6 +17,8 @@ Voor nu moeten we ons wat betreft het menu focussen op dat het met tab te gebrui
 
 Ook willen we nog pleasurable buttons maken, maar dit doet iedereen tijdens het werk aan de andere dingen.
 
+We moeten nu nieuwe branches maken voor de like interactie.
+
 - **Hoe gaat de samenwerking? Wat gaat goed? Wat kan beter?:**
 
-De samenwerking gaat erg goed. 
+De samenwerking gaat erg goed. Ook met de pull requests gaat het erg soepel. We kunnen wel vaker een standup doen.
