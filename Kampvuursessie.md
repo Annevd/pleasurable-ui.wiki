@@ -2,8 +2,21 @@
 
 - **Wat willen jullie opleveren?**
 
+Wij willen een toegankelijke, pleasurable website opleveren, die voldoet aan de huisstijl, goede performance heeft, en die makkelijk te gebruiken is. 
+
 - **Hoe ver zijn jullie?:**
+
+We hebben de lessons pagina, stories en playlists pagina's, de playlist detail pagina,, er is een like-interactie.
+We hebben deze week een heel pleasurable menu gemaakt.
 
 - **Wat moet er nog gedaan worden?:**
 
+We moeten nog een pleasurable like interactie maken, daar gaan we ons komende week (week2) op focussen. Tijdens week 3 willen we een pleasurable carousel hebben.
+
+Voor nu moeten we ons wat betreft het menu focussen op dat het met tab te gebruiken is, en dat het hamburger icoontje word geanimeerd. 
+
+Ook willen we nog pleasurable buttons maken, maar dit doet iedereen tijdens het werk aan de andere dingen.
+
 - **Hoe gaat de samenwerking? Wat gaat goed? Wat kan beter?:**
+
+De samenwerking gaat erg goed. 
