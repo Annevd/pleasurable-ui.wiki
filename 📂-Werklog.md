@@ -53,6 +53,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
 ![TuMiMundo-GoogleChrome2024-05-1614-11-00-Trim-ezgif com-video-to-gif-converter](https://github.com/Annevd/pleasurable-ui/assets/144004647/5a24201a-4fde-4acf-a1e5-7e919caae921)
 
+## Testen
+
+Het menu is volledig tab-baar en heeft de passende aria-labels. Ook scoort het 100% met de lighthouse test!
+
+![image](https://github.com/Annevd/pleasurable-ui/assets/144004647/623102aa-6ab4-4d9a-a240-835f79156316)
+
 
 ***
 
