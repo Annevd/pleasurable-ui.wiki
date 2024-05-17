@@ -4,6 +4,8 @@
 - [ ] maandag: via teams update geven over hoe ver we zijn met onze taak voor het weekend, en of we nog ergens tegen aan lopen.
 _[zie projectboard in progress](https://github.com/users/Annevd/projects/6/views/1)_
 
+# Team Canvas
+
 # Kampvuursessies
 
 ### 17.05 - week 1: menu
