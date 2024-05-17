@@ -1,6 +1,6 @@
 ## 17.05
 
-- **Wat willen jullie opleveren?:**
+- **Wat willen jullie opleveren?**
 
 - **Hoe ver zijn jullie?:**
 
