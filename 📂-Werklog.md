@@ -177,3 +177,19 @@ voor de zekerheid even een lighthouse test gedaan, en het is 100% accessible! He
 
 <img width="533" alt="Scherm­afbeelding 2024-05-16 om 16 00 16" src="https://github.com/Annevd/pleasurable-ui/assets/131701505/80746b8f-85de-4470-a2f7-e428f94472ef">
 
+## 17.05
+### hamburger icon animation (op de gemergde testbranch)
+
+We hebben Wing's menu gekozen om mee verder te gaan, en een paar kleine aanpassingen te maken hieraan. Zo ga ik zorgen dat het icoontje geanimeerd word wanneer je het menu opent of sluit.
+
+Ik heb eerst de checkbox en label vervangen voor een button, en mijn svg hier aan toegevoegd. Daarna heb ik de css en js toegevoegd.
+
+De animatie werkt nu wel als je er op klikt, maar het menu komt niet meer tevoorschijn.
+
+
+#### fixed it B)
+
+ik had de clip-path niet juist verplaatst. 
+
+![Schermopname2024-05-17om21 00 52-ezgif com-video-to-gif-converter](https://github.com/Annevd/pleasurable-ui/assets/131701505/778a7bd8-16e9-4ac0-9642-a3bd29091500)
+
