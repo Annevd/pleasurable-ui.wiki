@@ -1,4 +1,4 @@
-## 17.05
+## 17.05 - week 1: menu
 
 - **Wat willen jullie opleveren?**
 
