@@ -19,7 +19,7 @@ Welcome to the pleasurable-ui wiki!
 ### Week 1:
 - [x] Practicum User Generated Content
 - [x] Workshop Feature branches & pull requests
-- [ ] Code/Design-review
+- [x] Code/Design-review
 
 ### Week 2:
 - [ ] Workshop Selectors en states van interactieve elementen
