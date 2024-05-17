@@ -6,6 +6,10 @@ _[zie projectboard in progress](https://github.com/users/Annevd/projects/6/views
 
 # Team Canvas
 
+[Team canvas](https://www.figma.com/design/Y7nZopIJzzKfLLknWbx4Zd/Untitled?node-id=0%3A1&t=YbYKDrlvumgW68HC-1)
+
+![image](https://github.com/Annevd/pleasurable-ui/assets/144004647/bd3f958b-2ced-4265-93b9-5b5eac66659e)
+
 # Kampvuursessies
 
 ### 17.05 - week 1: menu
