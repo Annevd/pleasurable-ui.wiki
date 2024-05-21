@@ -60,8 +60,158 @@ Het menu is volledig tab-baar en heeft de passende aria-labels. Ook scoort het 1
 ![image](https://github.com/Annevd/pleasurable-ui/assets/144004647/623102aa-6ab4-4d9a-a240-835f79156316)
 
 ## 🔵 21.05:
-### Pleasurable carrousel + pagination
+### Pleasurable carrousel: Progressive Enhancement
 
+Voor de deeltaak PE van deze sprint maar óók voor de leertaak heb ik gewerkt aan de pleasurable laag van mijn carrousel.
+**Dit waren de voorgaande 3 lagen:**
+- **Laag 1 (functional):** HTML
+- **Laag 2 (reliable):** Scroll-snap met CSS zodat je zonder Javascript ook door de carrousel heen kan
+- **Laag 3 (usable):** Carrousel is bestuurbaar aan de hand van de knoppen met Javascript
+
+Voor de pleasurable laag (_**laag 4**_) heb ik een werkende paginatie gemaakt met een animatie. Óok kan je de carrousel nu besturen met de pijtljes op je toetsenbord, voor extra toegankelijk. Tot slot, als de carrousel niet verder naar links of naar rechts kan, wordt de animatie niet afgespeeld.
+
+1. **Bestuurbare carrousel met pijltjes:**
+
+Om ervoor te zorgen dat de carroussel ook bestuurbaar is met de pijltjes op je toetsenbord, heb ik gebruik gemaakt van 2 extra `eventListeners` met de `event keys` `arrowLeft` en `arrowRight`. Daarin zit dezelfde functionaliteit van de carrousel als in het `click` event. 
+
+Om te checken of het om `arrowLeft` of `arrowRight` gaat, heb ik gebruik gemaakt van een `switch` statement.  Dit is een manier om een variabele te vergelijken met verschillende waarden en op basis daarvan verschillende blokken code uit te voeren. Het is een alternatief voor meerdere `if...else if...else` statements.
+
+**Code met uitleg:**
+```JS
+document.addEventListener("keydown", function (event) {
+      switch(event.key) {
+          case 'ArrowLeft': //Als het pijltje naar links wordt ingedrukt, voer dan onderstaande code uit
+              if (carrousel.scrollLeft > 0) { //Als er nog content links is buiten je view, voer dan onderstaande code uit
+                  carrousel.scrollBy({ //Voorgaande carrousel logica
+                      left: -storyWidth.offsetWidth,
+                      behavior: "smooth",
+                  });
+              }
+              break;
+          case 'ArrowRight': //Als het pijltje naar rechts wordt ingedrukt, voer dan onderstaande code uit
+              if (carrousel.scrollLeft + carrousel.clientWidth < carrousel.scrollWidth) { //Als de huidige horizontale scrollpositie van de carrousel (carrousel.scrollLeft) plus de zichtbare breedte van de carousel (carrousel.clientWidth) kleiner is dan de totale breedte van alle inhoud binnen de carousel (carrousel.scrollWidth),
+//voer dan onderstaande code uit
+                  carrousel.scrollBy({ //Voorgaande carrousel logica
+                      left: storyWidth.offsetWidth,
+                      behavior: "smooth",
+                  });
+              }
+              break;
+      }
+  });
+```
+- **Notes:** Deze conditie, `if (carrousel.scrollLeft + carrousel.clientWidth < carrousel.scrollWidth)` zorgt ervoor dat de carrousel alleen naar rechts kan scrollen als er nog content aanwezig is om te laten zien. Zo ja, dan scrollt de carrousel naar rechts.
+
+2. **Paginatie animatie:**
+
+Om deze animatie te maken heb ik ten eerste de HTML veranderd van de paginatie. De knoppen zijn hetzelfde, alleen de paginanummers zijn veranderd naar bolletjes.
+
+- **HTML:**
+
+```HTML
+<div class="pagination-container"> <!-- container voor de bolletjes -->
+    <div class="little-dot  little-dot-first"></div> <!-- eerste kleine bolletje -->
+        <div class="little-dot">
+             <div class="big-dot-container"> <!-- container voor het grote bolletje-->
+                 <div class="big-dot"></div> <!-- het grote bolletje -->
+             </div>
+        </div>
+    <div class="little-dot  little-dot-last"></div> <!--laatste kleine bolletje -->
+</div>
+```
+
+- **CSS:**
+
+De `div`s krijgen gewoon styling met basic CSS om het eruit te laten zien als bolletjes.
+
+Om ervoor te zorgen dat de bolletjes op hun plek blijven voor, na en tijdens de animatie maak ik een class aan die de container van de paginatie `18px`/`-18px` naar rechts of links verplaatst.
+```CSS
+.transition-prev .pagination-container { /* Hetzelfde doe ik voor next */
+    animation: pagination-container-prev 0.3s forwards;
+  }
+
+@keyframes pagination-container-prev {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(18px); }
+}
+```
+Ook voor élk bolletje en elke kant (links/rechts) maak ik een class aan die deze naar voor of terug gaan animeren. Dus voor `little-dot-first` heb ik 2 classes, namelijk `.transition-prev` en `.transition-next` waarbij ook weer 2 keyframes horen: `slideLeft` en `slideRight`. Hetzelfde voor `little-dot-last`.
+
+```CSS
+  .transition-prev .little-dot-first { /*Dezelfde logica voor next */
+    animation: slideLeft 0.4s 0.3s forwards cubic-bezier(0.165, 0.84, 0.44, 1);
+  }
+
+@keyframes slideLeft { /* Dezelfde logica voor right maar dan natuurlijk +18px */
+  0% {
+    transform: translateX(0px);
+  }
+
+  100% {
+    transform: translateX(-18px);
+  }
+}
+```
+Voor het middelste grote bolletje maak ik ook weer een class aan die het bolletje naar links/rechts zal verplaatsen.
+
+```CSS
+  .transition-next .big-dot { /* In dit geval gaat het naar rechts */
+    right: auto;
+    left: -6px;
+  }
+```
+Ook heeft de big-dot container transities zodat het bolletje wel in het midden blijft staan voor, na en tijdens de animatie.
+
+```CSS
+.transition-next .big-dot-container {
+    right: auto;
+    left: 3px;
+  }
+
+  .transition-prev .big-dot-container {
+    animation: big-dot-container-prev 0.3s forwards;
+  }
+  
+  .transition-next .big-dot-container {
+    animation: big-dot-container-next 0.3s forwards;
+  }
+
+@keyframes big-dot-container-prev {
+  0% { transform: translateY(-50%); }
+  100% { transform: translateY(-50%) rotate(-179deg); }
+}
+
+@keyframes big-dot-container-next {
+  0% { transform: translateY(-50%); }
+  100% { transform: translateY(-50%) rotate(-181deg); }
+}
+```
+- **JS:**
+
+Voor de Javascript om de classes voor de animatie toe te voegen, schrijf ik de logica onder alle `eventListeners`. 
+
+**Bijvoorbeeld:**
+```JS
+nextButton.addEventListener("click", function () {
+      if (carrousel.scrollLeft + carrousel.clientWidth < carrousel.scrollWidth) {
+          carrousel.scrollBy({
+              left: storyWidth.offsetWidth,
+              behavior: "smooth",
+          });
+          paginationWrapper.classList.add('transition-next'); //Voegt de class van de animaties toe
+          setTimeout(cleanClasses, 500); //Haalt de animatie classes weg nadat deze zijn afgerond
+      }
+  });
+
+function cleanClasses() { //Functie om de animatie class weg te halen
+    paginationWrapper.classList.remove('transition-prev');
+    paginationWrapper.classList.remove('transition-next');
+}
+```
+
+**Dit is het eindresultaat:**
+
+![TuMiMundo-GoogleChrome2024-05-2112-36-27-Trim-ezgif com-resize](https://github.com/Annevd/pleasurable-ui/assets/144004647/16c23268-3db3-48c2-8f56-813416e7fd24)
 
 ***
 
