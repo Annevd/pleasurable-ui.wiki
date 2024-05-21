@@ -104,7 +104,7 @@ document.addEventListener("keydown", function (event) {
 
 2. **Paginatie animatie:**
 
-Om deze animatie te maken heb ik ten eerste de HTML veranderd van de paginatie. De knoppen zijn hetzelfde, alleen de paginanummers zijn veranderd naar bolletjes.
+Om deze animatie te maken heb ik ten eerste de HTML veranderd van de paginatie. De knoppen zijn hetzelfde, alleen de paginanummers zijn veranderd naar bolletjes. Ik heb gekeken naar [dit](https://codepen.io/MarioD/pen/OmWaqz?editors=1010) voorbeeld.
 
 - **HTML:**
 
