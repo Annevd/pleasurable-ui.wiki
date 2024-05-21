@@ -59,6 +59,9 @@ Het menu is volledig tab-baar en heeft de passende aria-labels. Ook scoort het 1
 
 ![image](https://github.com/Annevd/pleasurable-ui/assets/144004647/623102aa-6ab4-4d9a-a240-835f79156316)
 
+## 🔵 21.05:
+### Pleasurable carrousel + pagination
+
 
 ***
 
