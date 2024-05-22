@@ -216,7 +216,7 @@ function cleanClasses() { //Functie om de animatie class weg te halen
 ## 🟣 22.05
 ### Pleasurable like interactie
 
-Vandaag ben ik begonnen met het ontwerpen en maken van een pleasurable like interactie. Mijn oorspronkelijke idee was helaas te ingewikkeld en heb nu besloten een tweede idee te bouwen. Wanneer je een playlist liked, valt er boven het menu een hartje in het menu, als melding dat de playlist succesvol is geliked en ook op een andere pagina in het menu te vinden is.
+Vandaag ben ik begonnen met het ontwerpen en maken van een pleasurable like interactie. Mijn [oorspronkelijke idee](https://github.com/Annevd/pleasurable-ui/wiki/2.-Ontwerpen#schets-pleasurable-like-interaction) was helaas te ingewikkeld en heb nu besloten een tweede idee te bouwen. Wanneer je een playlist liked, valt er boven het menu een hartje in het menu, als melding dat de playlist succesvol is geliked en ook op een andere pagina in het menu te vinden is.
 
 Ik heb al een begin gemaakt aan de code maar is nog niet ver genoeg om uitgebreid te documenteren. Ook heb ik geprobeerd een custom viewtransition te maken alleen is dit vandaag nog niet gelukt. Ik kom hier morgen op terug! :)
 
