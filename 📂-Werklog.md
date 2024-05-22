@@ -353,3 +353,9 @@ ik had de clip-path niet juist verplaatst.
 
 ![Schermopname2024-05-17om21 00 52-ezgif com-video-to-gif-converter](https://github.com/Annevd/pleasurable-ui/assets/131701505/778a7bd8-16e9-4ac0-9642-a3bd29091500)
 
+### 22.05
+## Pleasurable Like
+
+Ik wil met een svg een animatie maken, maar geeen idee waar ik moet beginnen. Uiteindelijk [dit voorbeeld](https://codepen.io/team/keyframers/pen/poJjQbj?editors=1100) gevonden wat heel erg lijkt op wat ik wil doen. Ik ga hier verder mee aan de slag.
+
+
