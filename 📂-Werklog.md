@@ -213,6 +213,13 @@ function cleanClasses() { //Functie om de animatie class weg te halen
 
 ![TuMiMundo-GoogleChrome2024-05-2112-36-27-Trim-ezgif com-resize](https://github.com/Annevd/pleasurable-ui/assets/144004647/16c23268-3db3-48c2-8f56-813416e7fd24)
 
+## 22.05
+### Pleasurable like interactie
+
+Vandaag ben ik begonnen met het ontwerpen en maken van een pleasurable like interactie. Mijn oorspronkelijke idee was helaas te ingewikkeld en heb nu besloten een tweede idee te bouwen. Wanneer je een playlist liked, valt er boven het menu een hartje in het menu, als melding dat de playlist succesvol is geliked en ook op een andere pagina in het menu te vinden is.
+
+Ik heb al een begin gemaakt aan de code maar is nog niet ver genoeg om uitgebreid te documenteren. Ook heb ik geprobeerd een custom viewtransition te maken alleen is dit vandaag nog niet gelukt. Ik kom hier morgen op terug! :)
+
 ***
 
 
