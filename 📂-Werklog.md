@@ -217,6 +217,10 @@ function cleanClasses() { //Functie om de animatie class weg te halen
 
 Ik heb deze versie getest op Chrome en Firefox en het werkt zoals het zou moeten. Je kan swipen en klikken op de knoppen om door de carrousel heen te gaan. Ook kan je nu de pijltjes knoppen op je toetsen bord gebruiken en heeft de paginatie een leuke animatie.
 
+**Lighthouse test:**
+
+![image](https://github.com/Annevd/pleasurable-ui/assets/144004647/9328dc94-6f57-459e-9769-51e310124f4d)
+
 ## 🟣 22.05
 ### Pleasurable like interactie
 
