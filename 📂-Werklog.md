@@ -329,6 +329,8 @@ const tlAlert = gsap.timeline({ paused: true });
 
 **Dit is hoe dat er nu uit ziet:**
 
+![TuMiMundo-GoogleChrome2024-05-2311-22-22-Trim-ezgif com-video-to-gif-converter](https://github.com/Annevd/pleasurable-ui/assets/144004647/4b602810-1ddd-4c21-a96a-5210ffaa4690)
+
 **Bronnen:**
 - [GSAP](https://gsap.com/)
 - [View transitions](https://developer.mozilla.org/en-US/docs/Web/CSS/::view-transition)
