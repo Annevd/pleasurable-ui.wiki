@@ -213,6 +213,10 @@ function cleanClasses() { //Functie om de animatie class weg te halen
 
 ![TuMiMundo-GoogleChrome2024-05-2112-36-27-Trim-ezgif com-resize](https://github.com/Annevd/pleasurable-ui/assets/144004647/16c23268-3db3-48c2-8f56-813416e7fd24)
 
+### Testen
+
+Ik heb deze versie getest op Chrome en Firefox en het werkt zoals het zou moeten. Je kan swipen en klikken op de knoppen om door de carrousel heen te gaan. Ook kan je nu de pijltjes knoppen op je toetsen bord gebruiken en heeft de paginatie een leuke animatie.
+
 ## 🟣 22.05
 ### Pleasurable like interactie
 
@@ -334,6 +338,16 @@ const tlAlert = gsap.timeline({ paused: true });
 **Bronnen:**
 - [GSAP](https://gsap.com/)
 - [View transitions](https://developer.mozilla.org/en-US/docs/Web/CSS/::view-transition)
+
+### Testen
+
+Ik heb deze versie getest op Chrome en Firefox en het werkt zoals het zou moeten. 
+
+**Dit was het resultaat van de lighthouse test:**
+
+![image](https://github.com/Annevd/pleasurable-ui/assets/144004647/a478cbae-36db-4b6e-94f5-34af5c345ed5)
+
+De toegankelijkheid heb ik naar 100 gebracht door een passend `aria-label` toe te voegen.
 
 ***
 
