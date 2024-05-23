@@ -491,4 +491,26 @@ ik had de clip-path niet juist verplaatst.
 
 Ik wil met een svg een animatie maken, maar geeen idee waar ik moet beginnen. Uiteindelijk [dit voorbeeld](https://codepen.io/team/keyframers/pen/poJjQbj?editors=1100) gevonden wat heel erg lijkt op wat ik wil doen. Ik ga hier verder mee aan de slag.
 
+### 23.05
+## start
 
+begin van de button styling.
+
+<img width="55" alt="Scherm­afbeelding 2024-05-23 om 12 42 11" src="https://github.com/Annevd/pleasurable-ui/assets/131701505/b88a1345-01d8-4557-8fb7-0afa894c70cb">
+
+animatie bij :active 
+```css
+.like-button:active {
+  animation: depress 0.5s var(--easing) both;
+
+}
+
+@keyframes depress {
+  from, to {
+    transform: none;
+  }
+  50% {
+    transform: translateY(5%) scale(0.9);
+  }
+}
+```
