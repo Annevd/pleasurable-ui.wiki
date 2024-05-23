@@ -524,3 +524,7 @@ wat ik wilde lukte niet, kon niet vinden hoe ik verder moest, dus even mee gesto
 verder gegaan met de buttons ✨pleasurable✨ maken met hover en active states.
 
 ![Schermopname2024-05-23om15 06 03-ezgif com-video-to-gif-converter](https://github.com/Annevd/pleasurable-ui/assets/131701505/0f399469-06fe-41bd-b9b5-799731dd6960)
+
+ik heb `filter: saturate(2)` gebruikt om de kleur aan te passen, zonder voor elk menu item een andere kleur te moeten mee geven. 
+
+Na dit gifje heb ik de animatie iets aan gepast zodat ie wat minder heftig is, de rotatie is minder groot  en langzamer.
