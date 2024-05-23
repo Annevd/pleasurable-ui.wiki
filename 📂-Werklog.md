@@ -514,3 +514,13 @@ animatie bij :active
   }
 }
 ```
+
+## frustratie 😔
+
+wat ik wilde lukte niet, kon niet vinden hoe ik verder moest, dus even mee gestopt en wat anders gaan doen omdat ik anders mn laptop uit het raam ging gooien
+
+## button :hover ✨
+
+verder gegaan met de buttons ✨pleasurable✨ maken met hover en active states.
+
+![Schermopname2024-05-23om15 06 03-ezgif com-video-to-gif-converter](https://github.com/Annevd/pleasurable-ui/assets/131701505/0f399469-06fe-41bd-b9b5-799731dd6960)
