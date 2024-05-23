@@ -220,6 +220,119 @@ Vandaag ben ik begonnen met het ontwerpen en maken van een pleasurable like inte
 
 Ik heb al een begin gemaakt aan de code maar is nog niet ver genoeg om uitgebreid te documenteren. Ook heb ik geprobeerd een custom viewtransition te maken alleen is dit vandaag nog niet gelukt. Ik kom hier morgen op terug! :)
 
+## ⚫ 23.05:
+### Pleasurable like interactie: Progressive Enhancement
+
+Voor de deeltaak PE van deze sprint maar óók voor de leertaak heb ik gewerkt aan de pleasurable laag van de like interactie. Dit waren de voorgaande 3 lagen:
+
+1. **Laag 1 (functional):** HTML + werkend met server.js
+2. **Laag 2 (reliable):** CSS
+3. **Laag 3 (usable):** View transition + geen refresh met client-side fetch
+
+Voor de laatste laag (_**laag 4**_) ben ik bezig met custom view transitions en een pleasurable like interactie, waar je een melding krijg in je menu dat er een playlist geliked is met een animatie met GSAP. Dit is zodat de gebruiker weet dat zijn gelikede playlists ook onder hen profiel terug te vinden zijn. (Deze staan hier nu nog niet maar in de toekomst zouden ze daar wel kunnen komen te staan.)
+
+**Ik ben begonnen met de HTML om het hartje in het menuknopje te zetten:**
+```HTML
+<button class="menu-button home hamburger">
+    <svg class="heart" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Heart svg -->
+    </svg>
+
+    <svg viewBox="0 0 100 80" width="40" height="40" class="hamburger">
+        <!-- Hamburger svg -->
+    </svg>
+</button>
+```
+**Vervolgens heb ik het hartje absoluut gepositioneerd met CSS:**
+```CSS
+.heart {
+  position: absolute;
+  right: -0.2rem;
+  bottom: 2.5rem;
+  pointer-events: none; /* Zodat je er niet op kan klikken */
+  z-index: 101;
+}
+```
+**Daarna heb ik met GSAP het hartje zo geanimeerd dat het in het menu valt:**
+```JS
+const tlAlert = gsap.timeline({ paused: true });
+
+ tlAlert
+  .from(heart, { // Het hartje gaat vanaf...
+    duration:.6,
+    opacity:0,
+  })
+  .from(heart, { // Het hartje gaat vanaf...
+    duration:.8,
+    y:"-8em",
+    scale:3,
+    ease: "power2.in",
+  }, "<") // Het hartje animeert naar de originele positie die ik eerder met CSS heb aangegeven
+  .to(menuBtn, { // Het knopje animeert naar...
+    duration:.1,
+    y:"0.3em",
+  }, "-=.2")
+  .to(menuBtn, { // Het knopje animeert naar...
+    duration:1.5,
+    y:"0em",
+    ease: "elastic.out(1,0.3)",
+  });
+});
+```
+**Tot slot geef ik in de client-side fetch aan om de animatie te starten en de melding te weergeven zodra er een playlist geliked wordt:**
+```JS
+ forms.forEach(function (form) {
+    form.addEventListener("submit", function (event) {
+      loader.classList.add("show");
+
+      let data = new FormData(this);
+      data.append("enhanced", true);
+
+      const playlistItem = this.closest(".playlist"); // Om het eerste element met die class te vinden die het submit event getriggered heeft
+      const isLikeAction = playlistItem.classList.contains("unliked"); // Om te checken of het playlist de class "unliked" bevat, 
+// zodat de animatie alleen gebeurd als er een playlist geliked wordt, en niet ge-unliked
+
+      fetch(this.action, {
+        method: this.method,
+        body: new URLSearchParams(data),
+      })
+        .then(function (response) {
+          return response.text();
+        })
+        .then(function (responseHTML) {
+          if (document.startViewTransition) {
+            document.startViewTransition(function () {
+              document.querySelector(".liked-playlists > div").innerHTML = responseHTML;
+            });
+          } else {
+            document.querySelector(".liked-playlists > div").innerHTML = responseHTML;
+          }
+
+          loader.classList.remove("show");
+
+          if (isLikeAction) { // Als een playlist die nog nietgeliked is het submit event getriggered heeft...
+            playlistItem.classList.remove("unliked"); // Haal dan de class "unliked" weg, omdat deze nu wél geliked is
+          } else {
+            playlistItem.classList.add("unliked"); // Voeg anders de class weer toe
+          }
+        });
+
+      if (isLikeAction) { // Als een playlist die nog nietgeliked is het submit event getriggered heeft...
+        tlAlert.restart(); // Speel dan de animatie af
+        heartAlert.classList.add("heart-alert") // En voeg de melding toe aan het profiel
+      }
+
+      event.preventDefault();
+    });
+  });
+```
+
+**Dit is hoe dat er nu uit ziet:**
+
+**Bronnen:**
+- [GSAP](https://gsap.com/)
+- [View transitions](https://developer.mozilla.org/en-US/docs/Web/CSS/::view-transition)
+
 ***
 
 
