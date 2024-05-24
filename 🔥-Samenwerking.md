@@ -36,3 +36,21 @@ We moeten nu nieuwe branches maken voor de like interactie.
 - **Hoe gaat de samenwerking? Wat gaat goed? Wat kan beter?:**
 
 De samenwerking gaat erg goed. Ook met de pull requests gaat het erg soepel. We kunnen wel vaker een standup doen.
+
+### 24.05 - week 2: like & overig
+
+- **Wat willen jullie opleveren?**
+
+Wij willen een toegankelijke, pleasurable website opleveren, die voldoet aan de huisstijl, goede performance heeft, en die makkelijk te gebruiken is. 
+
+- **Hoe ver zijn jullie?:**
+
+We hebben nu een pleasurable menu met een mooie animatie op het openen hiervan en op de hamburger. We zijn allemaal bezig met een pleasurable like interactie, Wing en Anne hebben gewerkt aan een pleasurable carrousel paginatie, en Lisa is bezig geweest met mooie button hovers in het menu.
+
+- **Wat moet er nog gedaan worden?:**
+
+We moeten nog een like interactie, een carroussel, button hovers en de homepage mergen. Aan het einde moeten wij nog de laaste toegankelijkheid tests doen en checken op dubbele code en kijken of alles nog goed werkt.
+
+- **Hoe gaat de samenwerking? Wat gaat goed? Wat kan beter?:**
+
+De samenwerking gaat goed. Wij houden constant het project board bij en houden elkaar op de hoogte van waar we mee bezig zijn.
