@@ -528,3 +528,14 @@ verder gegaan met de buttons ✨pleasurable✨ maken met hover en active states.
 ik heb `filter: saturate(2)` gebruikt om de kleur aan te passen, zonder voor elk menu item een andere kleur te moeten mee geven. 
 
 Na dit gifje heb ik de animatie iets aan gepast zodat ie wat minder heftig is, de rotatie is minder groot  en langzamer.
+
+#### :focus-visible
+
+Ik heb een focus state gegeven, zodat als er tab gebruikt word, het ook duidelijk is welk element is geselecteerd. 
+
+```css
+.menu a:focus-visible {
+  scale: 1.01;
+  border: 5px solid var(--like);
+}
+```
