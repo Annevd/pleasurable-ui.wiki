@@ -531,7 +531,7 @@ Na dit gifje heb ik de animatie iets aan gepast zodat ie wat minder heftig is, d
 
 #### :focus-visible
 
-Ik heb een focus state gegeven, zodat als er tab gebruikt word, het ook duidelijk is welk element is geselecteerd. 
+Ik heb een focus state gegeven, zodat als er tab gebruikt word, het ook duidelijk is welk element is geselecteerd. nu krijgt het een rode border mee.
 
 ```css
 .menu a:focus-visible {
