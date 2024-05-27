@@ -22,18 +22,18 @@ Welcome to the pleasurable-ui wiki!
 - [x] Code/Design-review
 
 ### Week 2:
-- [ ] Workshop Selectors en states van interactieve elementen
-- [ ] Workshop Client-side scripting for UX
-- [ ] Code/Design-review
+- [x] Workshop Selectors en states van interactieve elementen
+- [x] Workshop Client-side scripting for UX
+- [x] Code/Design-review
 
 ### Week 3:
-- [ ] Workshop Client-side scripting for UX
+- [x] Workshop Client-side scripting for UX
 - [ ] Sprint review
 - [ ] Retrospect
 
 ## DoD
 
 - [ ] Je hebt je website samen ontworpen en gemaakt en de website is online gepubliceerd
-- [ ] Je hebt je proces bijgehouden van het iteratief (samen)werken in de Wiki
+- [x] Je hebt je proces bijgehouden van het iteratief (samen)werken in de Wiki
 - [ ] Je toont aan dat je in de bouw-, integratie- en testfase verschillende methoden en technieken hebt ingezet om samen te werken met code
-- [ ] Je hebt client-side scripting technieken gebruikt om een interface te ontwerpen en maken waar gebruikers blij van worden
+- [x] Je hebt client-side scripting technieken gebruikt om een interface te ontwerpen en maken waar gebruikers blij van worden
