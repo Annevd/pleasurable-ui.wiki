@@ -59,6 +59,11 @@ Het menu is volledig tab-baar en heeft de passende aria-labels. Ook scoort het 1
 
 ![image](https://github.com/Annevd/pleasurable-ui/assets/144004647/623102aa-6ab4-4d9a-a240-835f79156316)
 
+### Bronnen
+- [Theory of User Delight](https://www.nngroup.com/articles/theory-user-delight/)
+- [Frontend performance checklist](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/)
+- [A designers huide to documenting accessibilty](https://stephaniewalter.design/blog/a-designers-guide-to-documenting-accessibility-user-interactions/)
+
 ## 🔵 21.05:
 ### Pleasurable carrousel: Progressive Enhancement
 
@@ -221,6 +226,11 @@ Ik heb deze versie getest op Chrome en Firefox en het werkt zoals het zou moeten
 
 ![image](https://github.com/Annevd/pleasurable-ui/assets/144004647/9328dc94-6f57-459e-9769-51e310124f4d)
 
+### Bronnen:
+- [Theory of User Delight](https://www.nngroup.com/articles/theory-user-delight/)
+- [Frontend performance checklist](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/)
+- [A designers huide to documenting accessibilty](https://stephaniewalter.design/blog/a-designers-guide-to-documenting-accessibility-user-interactions/)
+
 ## 🟣 22.05
 ### Pleasurable like interactie
 
@@ -352,6 +362,13 @@ Ik heb deze versie getest op Chrome en Firefox en het werkt zoals het zou moeten
 ![image](https://github.com/Annevd/pleasurable-ui/assets/144004647/a478cbae-36db-4b6e-94f5-34af5c345ed5)
 
 De toegankelijkheid heb ik naar 100 gebracht door een passend `aria-label` toe te voegen.
+
+### Bronnen:
+- [Theory of User Delight](https://www.nngroup.com/articles/theory-user-delight/)
+- [Frontend performance checklist](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/)
+- [A designers huide to documenting accessibilty](https://stephaniewalter.design/blog/a-designers-guide-to-documenting-accessibility-user-interactions/)
+- [Disney principles](https://dribbble.com/stories/2020/07/27/disney-principles-of-animation-ui-interactions)
+- [Choosing the right easing](https://web.dev/articles/choosing-the-right-easing)
 
 ***
 
