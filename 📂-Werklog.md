@@ -554,3 +554,62 @@ Ik heb een focus state gegeven, zodat als er tab gebruikt word, het ook duidelij
   border: 5px solid var(--like);
 }
 ```
+
+## home page
+### 27.05
+
+Ben begonnen met de soort van interactie die ik wil hebben op de homepage, namelijk dat de ogen van de muis svg mijn cursor volgen. Hiervoor heb ik [deze codepen](https://codepen.io/GabEsu/pen/VdKjPE?editors=1010) gevonden. 
+
+Ik heb geprobeerd die code toe te passen, maar kreeg het niet werkend. Ik heb chatgpt gebruikt om het op een andere manier toe te passen, waarbij ik wat meer uitgebreide JS kreeg. Dit werkte ook niet echt lekker. 
+
+Hierna bedacht ik om te proberen om het apart toe te passen op de ogen, in plaats van op allebei tegelijk. Dit werkte wel! Het was een beetje spelen met de wiskund er achter, maar heb het nu precies goed gekregen!
+
+```js
+// Add an event listener to track mouse movement
+document.addEventListener('mousemove', (event) => {
+  // Get the current cursor position
+  const cursorX = event.clientX;
+  const cursorY = event.clientY;
+
+  // Select the elements representing the right eye area and right pupil
+  const rightEye = document.querySelector('.right-eye-area');
+  const rightPupil = document.querySelector('.right-pupil');
+  
+  // Select the elements representing the left eye area and left pupil
+  const leftEye = document.querySelector('.left-eye-area');
+  const leftPupil = document.querySelector('.left-pupil');
+  
+  // Move the right pupil according to the cursor position
+  moveRightEye(rightEye, rightPupil, cursorX, cursorY);
+  
+  // Move the left pupil according to the cursor position
+  moveLeftEye(leftEye, leftPupil, cursorX, cursorY);
+});
+
+// Function to move the right pupil
+function moveRightEye(rightEye, rightPupil, cursorX, cursorY) {
+  // Get the bounding rectangle of the right eye area
+  const rightEyeRect = rightEye.getBoundingClientRect();
+  // Calculate the center coordinates of the right eye area
+  const rightEyeCenterX = rightEyeRect.left + rightEyeRect.width / 2;
+  const rightEyeCenterY = rightEyeRect.top + rightEyeRect.height / 2;
+
+  // Calculate the difference between the cursor position and the eye center
+  const rightDeltaX = cursorX - rightEyeCenterX;
+  const rightDeltaY = cursorY - rightEyeCenterY;
+  // Calculate the distance between the cursor and the eye center
+  const rightDistance = Math.sqrt(rightDeltaX * rightDeltaX + rightDeltaY * rightDeltaY);
+
+  // Limit the pupil movement to within the eyeball
+  const rightMaxMovement = rightEyeRect.width / 8; // Maximum movement within the eye area (adjust as necessary)
+  const rightLimitedDistance = Math.min(rightDistance, rightMaxMovement);
+  // Calculate the angle between the cursor and the eye center
+  const rightAngle = Math.atan2(rightDeltaY, rightDeltaX);
+  // Calculate the new position for the right pupil
+  const rightPupilX = rightLimitedDistance * Math.cos(rightAngle);
+  const rightPupilY = rightLimitedDistance * Math.sin(rightAngle);
+
+  // Move the right pupil to the new position
+  rightPupil.style.transform = `translate(${rightPupilX}px, ${rightPupilY}px)`;
+}
+```
