@@ -417,7 +417,7 @@ keyboard test: tijdens de keyboard test kwam ik erachter dat hij niet door het m
 
 
 ## 🐢 22 mei 2024
-### pleasurable carrousel 
+### pleasurable carrousel: pagination with GSAP
 
 De huidige carrousel bestaat uit 3 lagen: een core html laag voor de functionaliteit, een extra css laag voor de styling (huisstijl en scroll + scroll-snap functie), en nog een laag voor het sliden door de carrousel met previous en next buttons.
 
