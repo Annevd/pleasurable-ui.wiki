@@ -499,7 +499,7 @@ function animateSelect(e) {
 ```
 
 ## 🐙 23 mei 2024 
-### navigeren door de kolommen
+### navigeren door de stories/carrousel
 
 Voor het navigeren naar de juiste kolom/pagina wanneer er op een van de paginering buttons wordt geklikt, selecteer ik weer de elementen. Ook heb ik een extra variabele aangemaakt die meet wat de totale breedte is van een kolom.
 
