@@ -613,3 +613,11 @@ function moveRightEye(rightEye, rightPupil, cursorX, cursorY) {
   rightPupil.style.transform = `translate(${rightPupilX}px, ${rightPupilY}px)`;
 }
 ```
+
+## homepage - text bubble
+
+Ik was begonnen met een text bubble toevoegen op de homepage met een svg. [Koop](https://codepen.io/KoopReynders/pen/xyReLB?editors=1100) heeft me hier iets veel makkelijkers voor gestuurd: clip path! met behulp van [deze bron](http://bennettfeely.com/clippy) .
+
+```css
+clip-path: polygon(0% 0%, 100% 0%, 100% 80%, 57% 80%, 45% 100%, 31% 80%, 0 80%);
+```
