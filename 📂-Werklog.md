@@ -370,9 +370,8 @@ De toegankelijkheid heb ik naar 100 gebracht door een passend `aria-label` toe t
 
 ***
 
-
-# 🦕 16 mei 2024:
-## wingsan
+# wingsan
+## 🦕 16 mei 2024:
 ### pleasurable menu: circular reveal menu transition
 
 Om een soort van circular reveal menu te maken heb ik eerst de code voor huidige dropdown menu weggehaald. Vervolgens heb ik het volgende toegevoegd voor de circular reveal effect.
@@ -407,13 +406,162 @@ Vervolgens zorg ik dat het menu wordt open getoggeld wanneer er op de button wor
 
 ![tm_circularrevealmenu](https://github.com/Annevd/pleasurable-ui/assets/144009709/2a716b5e-72f5-4377-a1cd-436ff5f2e068)
 
-## tests
+### tests
 
 performance en accessibility test:
 
 <img width="406" alt="Scherm­afbeelding 2024-05-16 om 23 45 45" src="https://github.com/Annevd/pleasurable-ui/assets/144009709/889d3ce4-d43c-4ac0-a105-8e819723ad8f">
 
 keyboard test: tijdens de keyboard test kwam ik erachter dat hij niet door het menu gaat. Dit komt doordat ik de ```button``` voor het hamburger-menu had veranderd naar een ```label``` tag. Oplossing: tab-index toevoegen.
+
+
+
+## 🐢 22 mei 2024
+### pleasurable carrousel 
+
+De huidige carrousel bestaat uit 3 lagen: een core html laag voor de functionaliteit, een extra css laag voor de styling (huisstijl en scroll + scroll-snap functie), en nog een laag voor het sliden door de carrousel met previous en next buttons.
+
+Momenteel bestaat de carrousel uit 3 kolommen. Ik wilde de huidige previous en next buttons uit de carrousel veranderen naar 3 knoppen voor de paginering, waarmee je met elke button naar de desbetreffende kolom/pagina binnen de carrousel kan navigeren. Dit heb ik pleasurable gemaakt door er een selector aan toe te voegen met een effect wanneer je over de buttons hovered.
+
+Eerst heb ik in html een lijst met knoppen aangemaakt, ook heb ik een lijst gemaakt voor styling van de knoppen.
+
+```ejs
+<div class="pagination">
+    <ul class="circles"> /* lijst met cirkels */
+        <li class="select"></li> /* dit dient als visuele selector */
+        <li class="circle"></li> /* cirkel ter styling van de buttons */
+        <li class="circle"></li>
+        <li class="circle"></li>
+    </ul>
+    <ul class="pages"> /* lijst met knoppen voor de navigatie */
+        <li class="page-number"><button>1</button></li>
+        <li class="page-number"><button>2</button></li>
+        <li class="page-number"><button>3</button></li>
+    </ul>
+</div>
+```
+
+Vervolgens heb ik in css gezorgd voor de styling van de paginering.
+
+<img width="257" alt="image" src="https://github.com/Annevd/pleasurable-ui/assets/144009709/09148aa3-e9b2-40df-8469-31a752a7e4d7">
+
+Met position relative op de parent-element en position absolute op child-elementen heb ik er voor gezorgd dat de bovenstaande .cirkels op dezelfde plaats komt te staan als de buttons. Met z-index zorg ik ervoor dat de buttons boven op de .circles uitkomen.
+
+```ejs
+.pagination {
+    position: relative;
+    display: flex;
+    justify-content: center;
+} 
+
+ .pagination .circles {
+    position: absolute;
+    z-index: 1;
+    background-color: transparent;
+  }
+
+.pagination .pages {
+    position: relative;
+    z-index: 2;
+  }
+
+```
+
+<img width="157" alt="image" src="https://github.com/Annevd/pleasurable-ui/assets/144009709/3faea2e3-1f2f-4308-902d-a2c599741aa3">
+
+Met javascript zorg ik er vervolgens voor dat de buttons geselecteerd kunnen worden wanneer er op gehovered wordt. Dit doe ik eerst door elementen te selecteren die nodig zijn. 
+
+```javascript
+ const buttons = document.querySelectorAll(".pagination button"); // alle buttons selecteren
+ const select = document.querySelector(".pagination .select"); // de selector selecteren
+```
+
+Vervolgens voeg ik een Eventlistener toe aan de buttons op hover voor het oproepen van de animatie bij hoveren.
+
+``` javascript
+buttons.forEach((button, index) => {
+  button.addEventListener("mouseenter", function(e) {
+    animateSelect(e);
+  });
+```
+
+De button moeten als volgt geanimeerd worden wanneer er wordt gehovered.
+
+``` javascript
+function animateSelect(e) {
+     const target = e.currentTarget; // variabele voor waar de muis zich op het moment bevind
+     gsap.to(select, { // verplaatsen van de selector naar de button waar de muis zich op dat moment bevindt
+         duration: 2, // verplaatsing duurt 2 seconden
+         x: target.offsetLeft - 37, // voor de positie van de selector
+         ease: Elastic.easeOut.config(0.8, 0.5) // voor het elastisch bewegen van de selector over de x-as
+     });
+ }
+```
+
+## 🐙 23 mei 2024 
+### navigeren door de kolommen
+
+Voor het navigeren naar de juiste kolom/pagina wanneer er op een van de paginering buttons wordt geklikt, selecteer ik weer de elementen. Ook heb ik een extra variabele aangemaakt die meet wat de totale breedte is van een kolom.
+
+``` javascript
+const storiesContent = document.querySelector(".stories-content"); // de stories selecteren
+```
+
+Ik voeg weer een evenlistener toe aan de buttons die de scrollToColumn functie aanroept wanneer er op een button wordt geklikt.
+
+``` javascript
+button.addEventListener("click", function() {
+    scrollToColumn(index);
+  });
+});
+```
+
+Daarna definieer ik hoe de scrollToColumn functie eruit moet zien:
+
+```javascript
+function scrollToColumn(index) {
+  const scrollPosition = columnWidth * index; // berekent de horizontale positie waar naar heen moet worden gescrolled: de breedte van een kolom x de index van de desbetreffende button waarop geklikt wordt.
+  gsap.to(storiesContent, { // animeren van de stories met gsap.
+    duration: 0.5,
+    scrollLeft: scrollPosition,  // scrollen naar de boven beschreven scrollpositie.
+    ease: 'power1.inOut' // ease in en out animatie van de scroll
+  });
+}
+```
+
+![pleasurable carrousel GSAP](https://github.com/Annevd/pleasurable-ui/assets/144009709/3d17f555-c3d9-4322-921a-1101cba87261)
+
+
+
+## 🐡 27 mei 2024 
+### toegankelijkheid + performance test
+
+accessibility + performance test via lighthouse: hieruit kwam een goede score (zie afbeelding).
+
+<img width="157" alt="image" src="https://github.com/Annevd/pleasurable-ui/assets/144009709/63ad364d-f942-4140-8d59-bb9e3ddb9e38">
+
+
+keyboard test: tijdens het tabben door de website, miste de focus op de paginering.
+
+Ik heb dit aangepast in javascript.
+
+hiermee zorg ik ervoor dat de selector ook wordt geanimeerd wanneer er op wordt gefocused.
+``` javascript
+button.addEventListener("focus", function(e) {
+      animateSelect(e);
+  });
+```
+
+en hiermee zorg ik voor scrollen naar de juiste kolom wanneer er op een button wordt gedrukt met de keyboard.
+```
+  button.addEventListener("keydown", function(e) {
+      if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          scrollToColumn(index);
+      }
+  });
+ });
+```
 
 ***
 
