@@ -12,7 +12,7 @@ Welcome to the pleasurable-ui wiki!
 
 - [📂 Werklog](https://github.com/Annevd/pleasurable-ui/wiki/Werklog-%F0%9F%93%82)
 - [🔥 Samenwerken](https://github.com/Annevd/pleasurable-ui/wiki/%F0%9F%94%A5-Samenwerking)
-- [🏃‍♀️ Sprint review](https://github.com/Annevd/pleasurable-ui/wiki/Sprint-review)
+- [🏃‍♀️ Sprint review](https://github.com/Annevd/pleasurable-ui/wiki/%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F-Sprint-review)
 
 ## Sprint planning
 
