@@ -762,6 +762,11 @@ function moveRightEye(rightEye, rightPupil, cursorX, cursorY) {
 }
 ```
 
+### testen 
+
+de performance en accessibility zijn beide goed. Kwam er hier wel achter dat de menu button niet accessible is, want die had geen arialabel. deze heb ik toegevoegd.
+```<button aria-label="open menu" class="menu-button home hamburger">```
+
 ### preview
 
 ![ScreenRecording2024-05-28at18 58 31-ezgif com-video-to-gif-converter](https://github.com/Annevd/pleasurable-ui/assets/131701505/f07b8c03-93a6-4db3-9f78-3d86c144a583)
