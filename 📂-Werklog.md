@@ -374,6 +374,8 @@ De toegankelijkheid heb ik naar 100 gebracht door een passend `aria-label` toe t
 ## 🦕 16 mei 2024:
 ### pleasurable menu: circular reveal menu transition
 
+Het huidige menu is een dropdown menu. Dit vond ik een beetje hard overkomen en daarom ben ik gaan kijken naar andere transities voor het menu. Ik heb besloten om een circular reveal menu te maken, omdat dit wat zachter oogt. De circulaire transitie is vloeiender dan de dropdown en is dus meer visually pleasing.
+
 Om een soort van circular reveal menu te maken heb ik eerst de code voor huidige dropdown menu weggehaald. Vervolgens heb ik het volgende toegevoegd voor de circular reveal effect.
 
 Als eerst heb ik van de buttons een toggle gemaakt voor het openen en sluiten van het menu. Hiervoor heb ik ```<button>``` veranderd naar ```<label>```. Omdat het ```for``` attribute niet werkt/bedoeld is voor de ```button``` tag.
@@ -421,7 +423,7 @@ keyboard test: tijdens de keyboard test kwam ik erachter dat hij niet door het m
 
 De huidige carrousel bestaat uit 3 lagen: een core html laag voor de functionaliteit, een extra css laag voor de styling (huisstijl en scroll + scroll-snap functie), en nog een laag voor het sliden door de carrousel met previous en next buttons.
 
-Momenteel bestaat de carrousel uit 3 kolommen. Ik wilde de huidige previous en next buttons uit de carrousel veranderen naar 3 knoppen voor de paginering, waarmee je met elke button naar de desbetreffende kolom/pagina binnen de carrousel kan navigeren. Dit heb ik pleasurable gemaakt door er een selector aan toe te voegen met een effect wanneer je over de buttons hovered.
+Momenteel bestaat de carrousel uit 3 kolommen. Ik wilde de huidige previous en next buttons uit de carrousel veranderen naar 3 knoppen voor de paginering, waarmee je met elke button naar de desbetreffende kolom/pagina binnen de carrousel kan navigeren. Dit heb ik pleasurable gemaakt door er een selector aan toe te voegen met een elastisch effect wanneer je over de buttons hovered, dit maakt het allemaal wat speelser.
 
 Eerst heb ik in html een lijst met knoppen aangemaakt, ook heb ik een lijst gemaakt voor styling van de knoppen.
 
