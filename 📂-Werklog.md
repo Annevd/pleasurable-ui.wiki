@@ -423,7 +423,7 @@ keyboard test: tijdens de keyboard test kwam ik erachter dat hij niet door het m
 
 De huidige carrousel bestaat uit 3 lagen: een core html laag voor de functionaliteit, een extra css laag voor de styling (huisstijl en scroll + scroll-snap functie), en nog een laag voor het sliden door de carrousel met previous en next buttons.
 
-Momenteel bestaat de carrousel uit 3 kolommen. Ik wilde de huidige previous en next buttons uit de carrousel veranderen naar 3 knoppen voor de paginering, waarmee je met elke button naar de desbetreffende kolom/pagina binnen de carrousel kan navigeren. Dit heb ik pleasurable gemaakt door er een selector aan toe te voegen met een elastisch effect wanneer je over de buttons hovered, dit maakt het allemaal wat speelser.
+Momenteel bestaat de carrousel uit 3 kolommen. Ik wilde de huidige previous en next buttons uit de carrousel veranderen naar 3 knoppen voor de paginering, waarmee je met elke button naar de desbetreffende kolom/pagina binnen de carrousel kan navigeren. Dit heb ik pleasurable gemaakt door er een selector aan toe te voegen met een elastisch effect wanneer je over de buttons hovered, dit maakt het allemaal wat speelser. Dit vond ik goed passen bij TuMi Mundo, omdat het een app is voor kinderen.
 
 Eerst heb ik in html een lijst met knoppen aangemaakt, ook heb ik een lijst gemaakt voor styling van de knoppen.
 
@@ -565,6 +565,13 @@ en hiermee zorg ik voor scrollen naar de juiste kolom wanneer er op een button w
  });
 ```
 
+## gebruikte bronnen
+
+https://www.nngroup.com/articles/theory-user-delight/
+
+https://dribbble.com/stories/2020/07/27/disney-principles-of-animation-ui-interactions
+
+https://gsap.com
 ***
 
 
