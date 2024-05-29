@@ -29,7 +29,7 @@ Welcome to the pleasurable-ui wiki!
 ### Week 3:
 - [x] Workshop Client-side scripting for UX
 - [x] Sprint review
-- [ ] Retrospect
+- [x] Retrospect
 
 ## DoD
 
