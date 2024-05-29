@@ -12,7 +12,7 @@ Welcome to the pleasurable-ui wiki!
 
 - [📂 Werklog](https://github.com/Annevd/pleasurable-ui/wiki/Werklog-%F0%9F%93%82)
 - [🔥 Samenwerken](https://github.com/Annevd/pleasurable-ui/wiki/%F0%9F%94%A5-Samenwerking)
-- [🏃‍♀️ Sprint review]()
+- [🏃‍♀️ Sprint review](https://github.com/Annevd/pleasurable-ui/wiki/Sprint-review)
 
 ## Sprint planning
 
@@ -28,12 +28,12 @@ Welcome to the pleasurable-ui wiki!
 
 ### Week 3:
 - [x] Workshop Client-side scripting for UX
-- [ ] Sprint review
+- [x] Sprint review
 - [ ] Retrospect
 
 ## DoD
 
-- [ ] Je hebt je website samen ontworpen en gemaakt en de website is online gepubliceerd
+- [x] Je hebt je website samen ontworpen en gemaakt en de website is online gepubliceerd
 - [x] Je hebt je proces bijgehouden van het iteratief (samen)werken in de Wiki
-- [ ] Je toont aan dat je in de bouw-, integratie- en testfase verschillende methoden en technieken hebt ingezet om samen te werken met code
+- [x] Je toont aan dat je in de bouw-, integratie- en testfase verschillende methoden en technieken hebt ingezet om samen te werken met code
 - [x] Je hebt client-side scripting technieken gebruikt om een interface te ontwerpen en maken waar gebruikers blij van worden
